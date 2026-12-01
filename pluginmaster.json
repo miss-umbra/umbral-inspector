@@ -1,0 +1,34 @@
+[
+  {
+    "Author": "Miss Umbra",
+    "Name": "Umbral Inspector",
+    "InternalName": "UmbraInspector",
+    "AssemblyVersion": "2.0.0.0",
+    "Description": "Keeps track of players, name/world/location/customization histories, alt characters, and retainers in a local SQLite database.",
+    "Punchline": "Track players and retainers locally using SQLite.",
+    "ApplicableVersion": "any",
+    "DalamudApiLevel": 15,
+    "RepoUrl": "https://github.com/miss-umbra/umbral-inspector",
+    "IconUrl": "https://i.imgur.com/NaIPwTc.png",
+    "Tags": [
+      "player",
+      "search",
+      "peepingtom",
+      "track",
+      "account",
+      "local",
+      "sqlite"
+    ],
+    "LoadRequiredState": 0,
+    "LoadSync": false,
+    "CanUnloadAsync": false,
+    "LoadPriority": 0,
+    "AcceptsFeedback": true,
+    "IsHide": false,
+    "IsTestingExclusive": false,
+    "LastUpdate": 1798521631,
+    "DownloadLinkInstall": "https://github.com/miss-umbra/umbral-inspector/releases/latest/download/latest.zip",
+    "DownloadLinkTesting": "https://github.com/miss-umbra/umbral-inspector/releases/latest/download/latest.zip",
+    "DownloadLinkUpdate": "https://github.com/miss-umbra/umbral-inspector/releases/latest/download/latest.zip"
+  }
+]

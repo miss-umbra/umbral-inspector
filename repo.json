@@ -1,0 +1,18 @@
+[
+  {
+    "Name": "UmbraInspector (Local)",
+    "Author": "Miss Umbra",
+    "Punchline": "Track players and retainers locally using SQLite.",
+    "Description": "Keeps track of players, name/world/location/customization histories, alt characters, and retainers in a local SQLite database.",
+    "AssemblyVersion": "2.0.0.0",
+    "InternalName": "UmbraInspector",
+    "RepoUrl": "https://github.com/Miss Umbra/UmbraInspector",
+    "IconUrl": "https://i.imgur.com/NaIPwTc.png",
+    "DownloadLinkInstall": "https://github.com/Miss Umbra/UmbraInspector/releases/download/2.0.0.0/latest.zip",
+    "DownloadLinkUpdate": "https://github.com/Miss Umbra/UmbraInspector/releases/download/2.0.0.0/latest.zip",
+    "DalamudApiLevel": 15,
+    "LastUpdate": 1734478026,
+    "Changelog": "- Stripped all remote API dependencies\n- Moved all record keeping to local SQLite\n- Updated to Dalamud API 15 (.NET 10)",
+    "Tags": [ "player", "search", "retainer", "track", "account", "local", "sqlite" ]
+  }
+]
