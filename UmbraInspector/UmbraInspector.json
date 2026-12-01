@@ -1,0 +1,18 @@
+{
+  "Author": "Miss Umbra",
+  "Name": "Umbral Inspector",
+  "Punchline": "Track players and retainers locally using SQLite.",
+  "Description": "Keeps track of players, name/world/location/customization histories, alt characters, and retainers in a local SQLite database.",
+  "InternalName": "UmbraInspector",
+  "IconUrl": "https://i.imgur.com/NaIPwTc.png",
+  "ApplicableVersion": "any",
+  "Tags": [
+    "player",
+    "search",
+    "peepingtom",
+    "track",
+    "account",
+    "local",
+    "sqlite"
+  ]
+}
