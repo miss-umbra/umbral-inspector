@@ -1,7 +1,13 @@
 # Umbral Inspector
 
 > **Track players, alternate characters, Free Companies, and retainers — 100% locally, with SQLite, zero telemetry, and zero centralized tracking servers.**
->
+
+## Install
+
+```
+https://raw.githubusercontent.com/miss-umbra/umbral-inspector/refs/heads/main/pluginmaster.json
+```
+
 <img width="811" height="583" alt="image" src="https://github.com/user-attachments/assets/8952ed8c-55ab-4301-b356-e625fea0d988" />
 <img width="776" height="415" alt="image" src="https://github.com/user-attachments/assets/15aba247-2da1-4048-86c5-911358e2ba5e" />
 <img width="277" height="382" alt="image" src="https://github.com/user-attachments/assets/5ac9f40c-e532-4f7c-a843-45a18eab5f6e" />
